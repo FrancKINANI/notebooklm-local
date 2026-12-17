@@ -158,8 +158,8 @@ python 3.11+
 ### 1. Clone & configure
 
 ```bash
-git clone https://github.com/yourname/localnotebook.git
-cd localnotebook
+git clone https://github.com/FrancKINANI/notebooklm-local.git
+cd notebooklm-local
 cp .env.example .env
 ```
 
